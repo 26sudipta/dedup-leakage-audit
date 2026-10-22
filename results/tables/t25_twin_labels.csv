@@ -1,0 +1,21 @@
+quantity,value,learner
+leaked test images,1084.0,1nn
+  all training twins share its label,1082.0,1nn
+  some training twin has another label,2.0,1nn
+twin label agreement,0.9981549815498155,1nn
+full: accuracy on leaked images with a mismatched twin,0.0,1nn
+full: accuracy on clean images,0.8003875968992248,1nn
+plus: accuracy on leaked images with a mismatched twin,0.0,1nn
+plus: accuracy on clean images,0.7968992248062016,1nn
+minus: accuracy on leaked images with a mismatched twin,0.0,1nn
+minus: accuracy on clean images,0.7926356589147286,1nn
+leaked test images,1084.0,linear
+  all training twins share its label,1082.0,linear
+  some training twin has another label,2.0,linear
+twin label agreement,0.9981549815498155,linear
+full: accuracy on leaked images with a mismatched twin,0.0,linear
+full: accuracy on clean images,0.7829457364341085,linear
+plus: accuracy on leaked images with a mismatched twin,0.0,linear
+plus: accuracy on clean images,0.7825581395348836,linear
+minus: accuracy on leaked images with a mismatched twin,0.0,linear
+minus: accuracy on clean images,0.7655038759689923,linear

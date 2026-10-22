@@ -1,0 +1,11 @@
+quantity,count
+train images,50000
+test images,10000
+test->train pairs (duplicates_cifar10.csv),286
+unique test images in those pairs,286
+unique train images in those pairs,279
+test->train pairs with Judgment 1,249
+test->train pairs with Judgment 2,37
+test->test pairs (duplicates_cifar10_test.csv),39
+"ciFAIR count: 286 + 39 (paper Sec. 3.3, 3.25%)",325
+distinct test images flagged in either list,308

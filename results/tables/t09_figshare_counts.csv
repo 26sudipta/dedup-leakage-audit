@@ -1,0 +1,12 @@
+quantity,count
+images,3064
+patients,233
+images glioma,1426
+images meningioma,708
+images pituitary,930
+patients glioma,89
+patients meningioma,82
+patients pituitary,62
+patients with more than one class,0
+images of size 512x512,3049
+images of size 256x256,15

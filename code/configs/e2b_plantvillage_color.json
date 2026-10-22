@@ -1,0 +1,33 @@
+{
+  "name": "e2b_plantvillage_color",
+  "experiment": "E2b",
+  "dataset": "plantvillage_color",
+  "design": "planted_group",
+  "condition": "color",
+  "test_fraction": 0.2,
+  "dose": 0.1,
+  "learners": [
+    "1nn",
+    "linear",
+    "ft_std"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "ft_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

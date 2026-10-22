@@ -1,0 +1,20 @@
+quantity,count
+"Kaggle tumour images (glioma, meningioma, pituitary)",5400
+"  traceable to figshare (NCC >= 0.98, same class)",4815
+  matched at >= 0.98 but to another class,13
+  matched only as a mirror image,3038
+traceable training images,3911
+traceable test images,904
+patients among traceable training images,232
+patients among traceable test images,209
+patients in both training and test,208
+traceable test images whose patient is in training,902
+  of them leaked under E3's twin groups,583
+  of them clean under E3's twin groups (patient-level leak only),319
+E3 clean test images,516
+E3 clean test images that are traceable,321
+plain matches only (the anchor's method): traceable test images,201
+  of them sharing a patient with plain-matched training images (anchor: 192 of 201),192
+  glioma: test images whose patient is in training (clean under E3),324 (205)
+  meningioma: test images whose patient is in training (clean under E3),181 (13)
+  pituitary: test images whose patient is in training (clean under E3),397 (101)

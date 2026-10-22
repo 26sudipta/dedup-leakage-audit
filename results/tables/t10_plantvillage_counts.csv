@@ -1,0 +1,16 @@
+quantity,count
+classes (colour),38
+images colour,54305
+images segmented,54306
+colour images with exactly one segmented match,54305
+colour images without a segmented file,0
+segmented images without a colour file,1
+"duplicate (class, source name) keys in colour",22
+leaf-map CSVs,31
+leaf-mapped classes,31
+images in leaf-mapped classes,47822
+  of which have a leaf id,42515
+  of which have no leaf id,5307
+distinct leaves,7946
+leaf-map rows that match no image,5
+source names listed under more than one leaf in a map,0

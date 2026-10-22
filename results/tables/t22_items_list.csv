@@ -1,0 +1,13 @@
+config,dataset,images,replicates,tint_alpha,tint_probe_accuracy,n_copy,n_tinted image,n_tinted copy
+e1_brain_mri_easy,brain_mri_v2,3200,10,0.0,,3200.0,,
+e1_brain_mri_random,brain_mri_v2,3200,10,0.0,,3200.0,,
+e1_brain_mri_hard,brain_mri_v2,3200,10,0.0,,3200.0,,
+e1_cifar10_easy,cifar10,20000,10,0.0,,20000.0,,
+e1_cifar10_random,cifar10,20000,10,0.0,,20000.0,,
+e1_cifar10_hard,cifar10,20000,10,0.0,,20000.0,,
+e2a_cifar10_tintnone,cifar10,20000,10,0.0,0.307,20000.0,,
+e2a_cifar10_tint0.6,cifar10,79520,10,0.11328125,0.6001000000000001,,59520.0,20000.0
+e2a_cifar10_tint0.8,cifar10,79520,10,0.1875,0.7968,,59520.0,20000.0
+e2a_cifar10_tint0.95,cifar10,79520,10,0.3125,0.9493,,59520.0,20000.0
+e2b_plantvillage_color,plantvillage_color,1964,10,0.0,,1964.0,,
+e2b_plantvillage_segmented,plantvillage_segmented,1964,10,0.0,,1964.0,,

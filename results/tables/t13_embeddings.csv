@@ -1,0 +1,5 @@
+name,rows,dim,gpu,seconds
+cifar10,60000,384,Tesla T4,383
+brain_mri_v2,7200,384,Tesla T4,72
+plantvillage_color,42515,384,Tesla T4,340
+plantvillage_segmented,42515,384,Tesla T4,320

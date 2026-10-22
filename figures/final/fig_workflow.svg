@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1291" viewBox="0 0 380 645.5" font-family="Helvetica, Arial, sans-serif">
+<title>Workflow of the leakage audit</title>
+<desc>Prepare datasets, detect twins, build leak conditions, train f+ and f- with paired seeds, score subsets, compute quantities, test statistically, verify independently.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10z" fill="#444441"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="380" height="645.5" fill="#FFFFFF"/>
+<rect x="12" y="248.5" width="356" height="94.5" rx="4" fill="none" stroke="#888780" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="40" y="10" width="300" height="58" rx="4" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="190" y="25.5" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Prepare datasets</text>
+<text x="190" y="42" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">CIFAR-10 with ciFAIR, brain MRI, PlantVillage</text>
+<text x="190" y="55.5" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Official splits; PlantVillage holds out 20% of leaves</text>
+<path d="M190 68 V82" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="40" y="84" width="300" height="71.5" rx="4" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="190" y="99.5" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Detect twins</text>
+<text x="190" y="116" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Correlation on 64×64 thumbnails, mirrors included</text>
+<text x="190" y="129.5" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Cut-off 0.95 on CIFAR-10, 0.98 on brain MRI</text>
+<text x="190" y="143" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">PlantVillage: photos of the same leaf</text>
+<path d="M190 155.5 V169.5" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="40" y="171.5" width="300" height="58" rx="4" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="190" y="187" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Build leak conditions</text>
+<text x="190" y="203.5" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Planted: 10% of test images, easy, random or hard</text>
+<text x="190" y="217" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Natural twins; border-tint and background shortcuts</text>
+<path d="M190 229.5 V240.5 H96 V259.5" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M190 240.5 H284 V259.5" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="26" y="261.5" width="140" height="44.5" rx="4" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="96" y="277" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Train <tspan font-style="italic">f</tspan><tspan dx="1" baseline-shift="super" font-size="80%">+</tspan></text>
+<text x="96" y="293.5" font-size="11" fill="#534AB7" text-anchor="middle" dominant-baseline="central">with the leak</text>
+<rect x="214" y="261.5" width="140" height="44.5" rx="4" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="284" y="277" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Train <tspan font-style="italic">f</tspan><tspan dx="1" baseline-shift="super" font-size="80%">−</tspan></text>
+<text x="284" y="293.5" font-size="11" fill="#534AB7" text-anchor="middle" dominant-baseline="central">no leak, same size</text>
+<text x="190" y="319" font-size="10.5" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Same seed, data order and settings</text>
+<text x="190" y="332" font-size="10.5" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">1-NN, linear probe, FT-std, FT-mem</text>
+<path d="M96 306 V353 H190 V367" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M284 306 V353 H190" fill="none" stroke="#444441" stroke-width="1.5"/>
+<rect x="40" y="369" width="300" height="44.5" rx="4" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="190" y="384.5" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Score subsets</text>
+<text x="190" y="401" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Accuracy of <tspan font-style="italic">f</tspan><tspan dx="1" baseline-shift="super" font-size="80%">+</tspan> and <tspan font-style="italic">f</tspan><tspan dx="1" baseline-shift="super" font-size="80%">−</tspan> on <tspan font-style="italic">L</tspan>, <tspan font-style="italic">C</tspan> and <tspan font-style="italic">L</tspan> ∪ <tspan font-style="italic">C</tspan></text>
+<path d="M190 413.5 V427.5" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="40" y="429.5" width="300" height="58" rx="4" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="190" y="445" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Compute quantities</text>
+<text x="190" y="461.5" font-size="11" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Δ<tspan baseline-shift="sub" font-size="80%">test</tspan>, <tspan font-style="italic">I</tspan>, <tspan font-style="italic">LB</tspan>, <tspan font-style="italic">D</tspan>, <tspan font-style="italic">S</tspan></text>
+<text x="190" y="475" font-size="11" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Error of the check: Δ<tspan baseline-shift="sub" font-size="80%">test</tspan> − <tspan font-style="italic">I</tspan> = <tspan font-style="italic">wD</tspan> − <tspan font-style="italic">S</tspan></text>
+<path d="M190 487.5 V501.5" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="40" y="503.5" width="300" height="58" rx="4" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="190" y="519" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Test statistically</text>
+<text x="190" y="535.5" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Cluster bootstrap, 2,000 resamples; Holm over P1–P7</text>
+<text x="190" y="549" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">P7: TOST equivalence within ±2 points</text>
+<path d="M190 561.5 V575.5" fill="none" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="40" y="577.5" width="300" height="58" rx="4" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="190" y="593" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Verify independently</text>
+<text x="190" y="609.5" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Separate scripts recheck all 197 FT-std and FT-mem</text>
+<text x="190" y="623" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">runs from their predictions and redo P1–P7</text>
+</svg>

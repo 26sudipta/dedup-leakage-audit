@@ -1,0 +1,11 @@
+# Datasets and caches rebuilt from data/DATASETS.md and the scripts
+data/raw/**
+data/processed/**
+data/external/**
+data/interim/embeddings/**
+results/runs/**
+results/checkpoints/**
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

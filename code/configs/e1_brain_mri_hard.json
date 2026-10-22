@@ -1,0 +1,36 @@
+{
+  "name": "e1_brain_mri_hard",
+  "experiment": "E1",
+  "dataset": "brain_mri_v2",
+  "design": "planted",
+  "condition": "hard10",
+  "difficulty": "hard",
+  "dose": 0.1,
+  "kappa": 1.0,
+  "twin_threshold": 0.98,
+  "twin_mirror": true,
+  "learners": [
+    "1nn",
+    "linear",
+    "ft_std"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "ft_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

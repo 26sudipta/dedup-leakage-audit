@@ -1,0 +1,8 @@
+test,cells,learner,estimand,kind,status,seeds,estimate,lo95,hi95,lo90,hi90,p,nan_draws,p_tost_1,p_tost_0.5,p_holm,outcome
+P1,e1_cifar10_hard,ft_std,check_error,below,run,"0,1,2,3,4",-0.01485,-0.01955,-0.01061,-0.01874,-0.01118,0.00050,0,,,0.00350,pass
+P2,e1_cifar10_easy,ft_std,check_error,above,run,"0,1,2,3,4",0.00600,0.00230,0.00972,0.00281,0.00911,0.00100,0,,,0.00400,pass
+P3,e1_brain_mri_hard,ft_std,check_error,below,run,"0,1,2,3,4",-0.03459,-0.04513,-0.02497,-0.04290,-0.02638,0.00050,0,,,0.00350,pass
+P4,e1_brain_mri_easy,ft_std,check_error,above,run,"0,1,2,3,4",0.00516,-0.00258,0.01301,-0.00122,0.01192,0.08596,0,,,0.17191,fail
+P5,e1_cifar10_random vs e2a_cifar10_tint0.95,ft_std,LB,contrast,run,"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17",0.04539,0.03908,0.05202,0.03990,0.05078,0.00050,0,,,0.00350,pass
+P6,e2b_plantvillage_segmented vs e2b_plantvillage_color,ft_std,LB,contrast,run,"0,1,2,3,4",0.00214,-0.00253,0.00717,-0.00160,0.00605,0.16792,0,,,0.17191,fail
+P7,e3_brain_mri,ft_std,delta_test,tost,run,"0,1,2,3,4",0.01489,0.01031,0.02006,0.01108,0.01927,0.02699,0,0.98451,1.00000,0.08096,inconclusive

@@ -1,0 +1,51 @@
+variant,seed,n_train,n_test,border_only_balanced_accuracy,chance,background_share_mean
+color,0,34039,8280,0.3890,0.0323,
+color,1,34116,8207,0.3755,0.0323,
+color,2,33842,8475,0.3663,0.0323,
+color,3,34248,8081,0.3841,0.0323,
+color,4,34029,8283,0.3961,0.0323,
+color,5,34081,8253,0.3924,0.0323,
+color,6,33916,8402,0.3927,0.0323,
+color,7,34204,8111,0.3901,0.0323,
+color,8,34029,8269,0.4018,0.0323,
+color,9,34089,8232,0.3919,0.0323,
+segmented,0,34039,8280,0.3515,0.0323,
+segmented,1,34116,8207,0.3599,0.0323,
+segmented,2,33842,8475,0.3535,0.0323,
+segmented,3,34248,8081,0.3688,0.0323,
+segmented,4,34029,8283,0.3588,0.0323,
+segmented,5,34081,8253,0.3557,0.0323,
+segmented,6,33916,8402,0.3567,0.0323,
+segmented,7,34204,8111,0.3599,0.0323,
+segmented,8,34029,8269,0.3690,0.0323,
+segmented,9,34089,8232,0.3498,0.0323,
+"color, background only",0,34039,8280,0.4520,0.0323,0.5474
+"color, background colour only",0,34039,8280,0.3993,0.0323,0.5474
+"color, background share only",0,34039,8280,0.0835,0.0323,0.5474
+"color, background only",1,34116,8207,0.4580,0.0323,0.5474
+"color, background colour only",1,34116,8207,0.3937,0.0323,0.5474
+"color, background share only",1,34116,8207,0.0883,0.0323,0.5474
+"color, background only",2,33842,8475,0.4570,0.0323,0.5474
+"color, background colour only",2,33842,8475,0.3906,0.0323,0.5474
+"color, background share only",2,33842,8475,0.0882,0.0323,0.5474
+"color, background only",3,34248,8081,0.4686,0.0323,0.5474
+"color, background colour only",3,34248,8081,0.4030,0.0323,0.5474
+"color, background share only",3,34248,8081,0.0909,0.0323,0.5474
+"color, background only",4,34029,8283,0.4669,0.0323,0.5474
+"color, background colour only",4,34029,8283,0.4025,0.0323,0.5474
+"color, background share only",4,34029,8283,0.0887,0.0323,0.5474
+"color, background only",5,34081,8253,0.4573,0.0323,0.5474
+"color, background colour only",5,34081,8253,0.3918,0.0323,0.5474
+"color, background share only",5,34081,8253,0.0924,0.0323,0.5474
+"color, background only",6,33916,8402,0.4592,0.0323,0.5474
+"color, background colour only",6,33916,8402,0.4033,0.0323,0.5474
+"color, background share only",6,33916,8402,0.0861,0.0323,0.5474
+"color, background only",7,34204,8111,0.4595,0.0323,0.5474
+"color, background colour only",7,34204,8111,0.3928,0.0323,0.5474
+"color, background share only",7,34204,8111,0.0900,0.0323,0.5474
+"color, background only",8,34029,8269,0.4613,0.0323,0.5474
+"color, background colour only",8,34029,8269,0.3900,0.0323,0.5474
+"color, background share only",8,34029,8269,0.0979,0.0323,0.5474
+"color, background only",9,34089,8232,0.4611,0.0323,0.5474
+"color, background colour only",9,34089,8232,0.3978,0.0323,0.5474
+"color, background share only",9,34089,8232,0.0902,0.0323,0.5474

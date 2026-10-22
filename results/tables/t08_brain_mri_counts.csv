@@ -1,0 +1,11 @@
+,,testing,training,total
+v1,ALL,1311,5712,7023
+v1,glioma,300,1321,1621
+v1,meningioma,306,1339,1645
+v1,notumor,405,1595,2000
+v1,pituitary,300,1457,1757
+v2,ALL,1600,5600,7200
+v2,glioma,400,1400,1800
+v2,meningioma,400,1400,1800
+v2,notumor,400,1400,1800
+v2,pituitary,400,1400,1800

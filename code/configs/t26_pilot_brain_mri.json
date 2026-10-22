@@ -1,0 +1,25 @@
+{
+  "name": "t26_pilot_brain_mri",
+  "experiment": "T26 pilot",
+  "dataset": "brain_mri_v2",
+  "design": "planted",
+  "condition": "random10",
+  "difficulty": "random",
+  "dose": 0.1,
+  "kappa": 1.0,
+  "twin_threshold": 0.98,
+  "twin_mirror": true,
+  "learners": [
+    "ft_std"
+  ],
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "ft_seeds": [
+    100,
+    101,
+    102
+  ]
+}

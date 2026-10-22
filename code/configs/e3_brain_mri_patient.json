@@ -1,0 +1,26 @@
+{
+  "name": "e3_brain_mri_patient",
+  "experiment": "E3",
+  "dataset": "brain_mri_v2",
+  "design": "natural",
+  "condition": "official_patient",
+  "twin_threshold": 0.98,
+  "twin_mirror": true,
+  "patient_groups": true,
+  "learners": [
+    "1nn",
+    "linear"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

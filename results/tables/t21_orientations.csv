@@ -1,0 +1,12 @@
+orientations,threshold,test_flagged,of
+plain,0.98,479,1600
+plain or mirrored,0.98,1083,1600
+any of 8,0.98,1089,1600
+only rot0,0.98,479,1600
+only rot90,0.98,0,1600
+only rot180,0.98,368,1600
+only rot270,0.98,0,1600
+only mirror+rot0,0.98,951,1600
+only mirror+rot90,0.98,0,1600
+only mirror+rot180,0.98,368,1600
+only mirror+rot270,0.98,0,1600

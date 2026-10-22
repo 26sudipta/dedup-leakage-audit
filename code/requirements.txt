@@ -1,0 +1,20 @@
+# Phase 0 / T05 environment, pinned 18 Oct 2026 so the laptop and Colab match.
+# Python 3.13 (Colab's version). The CUDA 12.6 build runs on the laptop's MX450 and on Colab's T4.
+# Laptop setup (from the project root):
+#   uv venv --python 3.13 .venv
+#   uv pip install --python .venv/bin/python -r code/requirements.txt
+# Colab: run code/notebooks/T05_colab_check.ipynb.
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126
+scikit-learn==1.9.1
+numpy==2.5.2
+pandas==3.0.6
+Pillow==12.3.0
+h5py==3.16.0
+matplotlib==3.11.2
+transformers==5.20.1
+# Phase 1 / T08: Kaggle downloads (token in ~/.kaggle/access_token, never in the repo).
+kagglehub==1.0.2
+# Phase 2 / T11: unit tests (run: .venv/bin/python -m pytest code/tests).
+pytest==9.1.1

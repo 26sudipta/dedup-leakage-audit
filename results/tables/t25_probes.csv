@@ -1,0 +1,6 @@
+probe,balanced_accuracy,balanced_accuracy_clean,chance
+"border-only (strip mean colours, E2a yardstick)",0.4225,,0.2500
+"border pixels (16x16 grayscale, linear probe)",0.6594,0.6617,0.2500
+"centre pixels (16x16 grayscale, linear probe)",0.6400,0.6915,0.2500
+"file structure, four classes (gradient boosting)",0.6362,0.7329,0.2500
+"file structure, tumour vs none (gradient boosting)",0.9208,0.9167,0.5000

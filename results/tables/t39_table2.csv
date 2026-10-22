@@ -1,0 +1,13 @@
+explanation,verdict,part,state
+Leaked images are harder,ruled out,"D below zero, FT-std",fails
+Leaked images are harder,ruled out,"LB above zero, FT-std",holds
+The 12-epoch recipe does not memorize,ruled out,"LB near zero, FT-std",fails
+The 12-epoch recipe does not memorize,ruled out,"LB above zero, FT-mem",holds
+The 12-epoch recipe does not memorize,ruled out,"LB above zero, 1-NN",holds
+Shortcuts already solve the task,ruled out,"Acc(L, f-) near 1, FT-std",open
+Shortcuts already solve the task,ruled out,"LB near zero, 1-NN",fails
+Shortcuts already solve the task,ruled out,"LB near zero, Linear probe",fails
+Shortcuts already solve the task,ruled out,"LB near zero, FT-std",fails
+Shortcuts already solve the task,ruled out,"LB near zero, FT-mem",fails
+Twins carry different labels,supported,a leaked image has a twin with another label,holds
+Twins carry different labels,supported,"FT-std f+ on those minus Acc(C, f+) below zero",holds

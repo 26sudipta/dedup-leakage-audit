@@ -1,0 +1,38 @@
+{
+  "name": "e2a_cifar10_tint0.6",
+  "experiment": "E2a",
+  "dataset": "cifar10",
+  "design": "planted",
+  "condition": "tint0.6",
+  "difficulty": "random",
+  "dose": 0.1,
+  "kappa": 1.0,
+  "twin_threshold": 0.95,
+  "twin_mirror": true,
+  "cifair_groups": true,
+  "tint_target": 0.6,
+  "tint_alpha": 0.11328125,
+  "learners": [
+    "1nn",
+    "linear"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "ft_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

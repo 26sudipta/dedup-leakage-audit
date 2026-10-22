@@ -1,0 +1,17 @@
+config,learner,class,n_leaked,n_clean,acc_L_minus,acc_C_minus,acc_L_plus,D_within_class
+e3_brain_mri,1nn,glioma,121,279,0.7934,0.7312,0.9835,0.0622
+e3_brain_mri,1nn,meningioma,273,127,0.6410,0.7795,1.0000,-0.1385
+e3_brain_mri,1nn,notumor,394,6,0.9315,1.0000,0.9914,-0.0685
+e3_brain_mri,1nn,pituitary,296,104,0.9426,0.9615,0.9966,-0.0190
+e3_brain_mri,linear,glioma,121,279,0.8512,0.6631,0.9165,0.1882
+e3_brain_mri,linear,meningioma,273,127,0.7179,0.8268,0.9418,-0.1088
+e3_brain_mri,linear,notumor,394,6,0.9442,1.0000,0.9916,-0.0558
+e3_brain_mri,linear,pituitary,296,104,0.9561,0.9519,0.9686,0.0042
+e3_brain_mri_patient,1nn,glioma,326,74,0.6626,0.0541,0.6273,0.6085
+e3_brain_mri_patient,1nn,meningioma,286,114,0.5350,0.7632,0.7308,-0.2282
+e3_brain_mri_patient,1nn,notumor,394,6,0.9645,1.0000,0.9901,-0.0355
+e3_brain_mri_patient,1nn,pituitary,398,2,0.2663,1.0000,0.7982,-0.7337
+e3_brain_mri_patient,linear,glioma,326,74,0.6564,0.0270,0.7500,0.6294
+e3_brain_mri_patient,linear,meningioma,286,114,0.7308,0.9123,0.8000,-0.1815
+e3_brain_mri_patient,linear,notumor,394,6,0.9695,1.0000,0.9924,-0.0305
+e3_brain_mri_patient,linear,pituitary,398,2,0.3040,0.0000,0.8771,0.3040

@@ -1,0 +1,26 @@
+{
+  "name": "t26_pilot_cifar10",
+  "experiment": "T26 pilot",
+  "dataset": "cifar10",
+  "design": "planted",
+  "condition": "random10",
+  "difficulty": "random",
+  "dose": 0.1,
+  "kappa": 1.0,
+  "twin_threshold": 0.95,
+  "twin_mirror": true,
+  "cifair_groups": true,
+  "learners": [
+    "ft_std"
+  ],
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "ft_seeds": [
+    100,
+    101,
+    102
+  ]
+}

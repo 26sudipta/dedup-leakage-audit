@@ -1,0 +1,13 @@
+config,estimand,pilot_seeds,mean,sd_seeds,sd_seeds_upper80,seeds_difference,seeds_equivalence,seeds_difference_upper80,seeds_equivalence_upper80,sd_one_seed_test_groups,sd_floor_test_groups,seeds_difference_bootstrap,seeds_equivalence_bootstrap
+t26_pilot_brain_mri,I,3,0.01313,0.00062,0.00132,5,5,5,5,0.00510,0.00163,5,5
+t26_pilot_brain_mri,LB,3,0.03551,0.01923,0.04072,32,34,133,144,0.01342,0.00651,,
+t26_pilot_brain_mri,delta_test,3,0.00967,0.00107,0.00227,5,5,5,5,0.00188,0.00101,5,5
+t26_pilot_brain_mri,S,3,0.00835,0.00404,0.00854,5,5,8,8,0.00559,0.00129,5,5
+t26_pilot_brain_mri,D,3,0.02794,0.02907,0.06155,69,74,,,0.01624,0.00597,,
+t26_pilot_brain_mri,check_error,3,-0.00346,0.00153,0.00323,5,5,5,5,0.00581,0.00156,5,5
+t26_pilot_cifar10,I,3,0.00407,0.00186,0.00393,5,5,5,5,0.00221,0.00045,5,5
+t26_pilot_cifar10,LB,3,0.04256,0.00908,0.01921,9,9,31,34,0.00702,0.00127,8,9
+t26_pilot_cifar10,delta_test,3,0.00456,0.00034,0.00072,5,5,5,5,0.00057,0.00013,5,5
+t26_pilot_cifar10,S,3,-0.00033,0.00123,0.00260,5,5,5,5,0.00233,0.00046,5,5
+t26_pilot_cifar10,D,3,0.00162,0.01197,0.02534,14,14,53,57,0.00804,0.00078,12,13
+t26_pilot_cifar10,check_error,3,0.00049,0.00214,0.00453,5,5,5,5,0.00236,0.00039,5,5
