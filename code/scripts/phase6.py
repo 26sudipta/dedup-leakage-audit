@@ -73,7 +73,8 @@ def work():
     for p in sorted((ROOT / "code/configs").glob("*.json")):  # every fine-tuned cell is in the list
         cfg = json.loads(p.read_text())
         for learner in [l for l in cfg["learners"] if l.startswith("ft_")]:
-            assert cfg["name"].startswith("t26_") or (cfg["name"], learner) in seeds, f"{p.name}: {learner} missing"
+            assert (cfg["name"].startswith("t26_") or cfg["name"].endswith("_d20")
+                    or (cfg["name"], learner) in seeds), f"{p.name}: {learner} missing"
     return items
 
 

@@ -118,24 +118,27 @@ def latex(rows, partial, verdict_rows, footer):
            r"\caption{On brain MRI the leak did raise accuracy, and the check overstates the rise because the "
            r"leaked images are easier ($D>0$). E3 on the official split (points of accuracy, "
            r"mean over seeds with 95\% intervals; twin groups include mirror images).}",
-           r"\label{tab:case}", r"\scriptsize", r"\setlength{\tabcolsep}{3pt}",
-           r"\begin{tabular}{l" + "r" * len(COLUMNS) + "}", r"\toprule",
-           "Learner & " + " & ".join(h for _, h in COLUMNS) + r" \\", r"\midrule"]
+           r"\label{tab:case}", r"\scriptsize", r"\setlength{\tabcolsep}{2.2pt}", r"\renewcommand{\arraystretch}{1.15}",
+           # Full grid at the column's width, so it lines up with the notes below: the five terms share the width
+           # left over by the learner names and the accuracy column.
+           r"\begin{tabularx}{\columnwidth}{|l|" + r">{\raggedleft\arraybackslash}X|" * (len(COLUMNS) - 1) + "r|}",
+           r"\hline",
+           "Learner & " + " & ".join(h for _, h in COLUMNS) + r" \\ \hline"]
     for l in LEARNERS:
         r = rows.get(l) or partial.get(l)
         if r is None:
-            out.append(NAME[l] + " & " + " & ".join(["--"] * len(COLUMNS)) + r" \\")
+            out.append(NAME[l] + " & " + " & ".join(["--"] * len(COLUMNS)) + r" \\ \hline")
             continue
         est, ci = zip(*[fmt(r[k], r[f"{k}_lo"], r[f"{k}_hi"], pct=k.startswith("acc")) for k, _ in COLUMNS])
+        est, ci = [[s.replace("-", "$-$") for s in x] for x in (est, ci)]  # a true minus sign, not a hyphen
         mark = "" if l in rows else r"$^\dagger$"
-        out.append(NAME[l] + mark + " & " + " & ".join(est) + r" \\")
-        out.append(" & " + " & ".join(rf"{{\tiny {c}}}" for c in ci) + r" \\")
-    out.append(r"\midrule")
-    out.append(r"\multicolumn{" + str(len(COLUMNS) + 1) + r"}{p{0.95\columnwidth}}{\textbf{Verdicts (registered signatures):} "
-               + "; ".join(f"{k.lower()}: \\emph{{{v}}}" for k, v in verdict_rows) + r".} \\")
-    out.append(r"\bottomrule")
-    out.append(r"\end{tabular}")
-    out.append(r"\par\smallskip\parbox{\columnwidth}{\scriptsize " + footer
+        out.append(r"\multirow{2}{*}{" + NAME[l] + mark + "} & " + " & ".join(est) + r" \\")  # estimate over its interval
+        out.append(" & " + " & ".join(rf"{{\fontsize{{6}}{{7}}\selectfont {c}}}" for c in ci) + r" \\ \hline")
+    out.append(r"\end{tabularx}")
+    # The verdicts sit below the table, outside its borders, above the other notes.
+    verdicts = (r"\textbf{Verdicts (registered signatures):} "
+                + "; ".join(f"{k.lower()}: \\emph{{{v}}}" for k, v in verdict_rows) + ".")
+    out.append(r"\par\smallskip\parbox{\columnwidth}{\scriptsize " + verdicts + r"\par " + footer
                + (r" $^\dagger$Preview: not every registered seed is in." if partial else "") + "}")
     out.append(r"\end{table}")
     return "\n".join(out) + "\n"
@@ -148,9 +151,9 @@ def footer_text(rows):
     border = probes[probes.probe.str.startswith("border-only")].balanced_accuracy.iloc[0]
     leaked = int(lab[lab.quantity == "leaked test images"].value.iloc[0])
     mism = int(lab[lab.quantity.str.strip() == "some training twin has another label"].value.iloc[0])
-    text = (f"Twin rate: {leaked:,} of 1,600 test images ({100 * leaked / 1600:.1f}\\%) have a training twin "
-            f"(NCC $\\ge$ 0.98, mirror images included). Twin label agreement: {agree:.3f} "
-            f"({mism} of the {leaked:,} leaked images have a twin with another label). "
+    text = (f"Twins: {leaked:,} of the 1,600 test images ({100 * leaked / 1600:.1f}\\%) have one in training "
+            f"at NCC $\\ge$ 0.98, counting mirror images. Label agreement among twins is {agree:.3f}; "
+            f"just {mism} of the {leaked:,} leaked images have a twin with another label. "
             f"Border-only balanced accuracy: {border:.3f} (chance 0.25).")
     r = rows.get("ft_std")
     if r is not None and "anchor_full_delta_test" in r and not pd.isna(r["anchor_full_delta_test"]):
